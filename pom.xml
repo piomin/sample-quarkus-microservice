@@ -19,7 +19,7 @@
     <quarkus.platform.version>4.0.2</quarkus.platform.version>
     <skipITs>true</skipITs>
     <sonar-maven-plugin.version>5.9.0.7382</sonar-maven-plugin.version>
-    <surefire-plugin.version>3.6.1</surefire-plugin.version>
+    <surefire-plugin.version>3.7.0</surefire-plugin.version>
   </properties>
 
   <dependencyManagement>
